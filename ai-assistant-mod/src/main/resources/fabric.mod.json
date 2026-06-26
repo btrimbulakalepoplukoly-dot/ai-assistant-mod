@@ -1,0 +1,24 @@
+{
+  "schemaVersion": 1,
+  "id": "aiassistant",
+  "version": "1.0.0",
+  "name": "AI Builder Assistant",
+  "description": "Натисни J щоб відкрити AI будівельний асистент. Пиши команди — AI будує!",
+  "authors": ["AI Assistant Mod"],
+  "contact": {},
+  "license": "MIT",
+  "icon": "assets/aiassistant/icon.png",
+  "environment": "client",
+  "entrypoints": {
+    "main": ["com.aiassistant.AiAssistantMod"],
+    "client": ["com.aiassistant.client.AiAssistantClient"]
+  },
+  "mixins": [],
+  "depends": {
+    "fabricloader": ">=0.15.0",
+    "fabric-api": "*",
+    "minecraft": "~1.21",
+    "java": ">=21"
+  },
+  "suggests": {}
+}
